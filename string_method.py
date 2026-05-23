@@ -1,0 +1,10 @@
+course = 'Python for beginners'
+print (course[])
+print (len('Python'))
+print (course.find('s'))
+print (course.upper())
+print (course.title())
+print (course.casefold())
+print (course.find('r'))
+print (course.replace("beginners" , "beginner's"))
+print ('for' in course)
